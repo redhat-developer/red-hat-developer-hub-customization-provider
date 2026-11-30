@@ -26,3 +26,6 @@ This app was created using the [Express application generator][expressgen].
 
 [express]: https://expressjs.com/
 [expressgen]: https://expressjs.com/en/starter/generator.html
+
+## Reporting Issues 
+Report bugs in the [Red Hat Developer Hub Bugs Jira project (RHDHBUGS)](https://redhat.atlassian.net/projects/RHDHBUGS/summary).
